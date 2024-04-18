@@ -24,5 +24,5 @@ We currently host 15 [public repositories](https://github.com/orgs/dqrobotics/re
    - [python](https://github.com/dqrobotics/python): The DQ Robotics library in Python;
    - [python-examples](https://github.com/dqrobotics/python-examples): DQ Robotics Python examples.
 
-### Available crash courses:
+## Available crash courses:
 - [learning-dqrobotics-in-matlab](https://github.com/dqrobotics/learning-dqrobotics-in-matlab): A MATLAB tutorial that will guide you from basic operations to modeling and control of robotic manipulators.
