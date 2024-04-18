@@ -1,0 +1,1 @@
+DQ Robotics is brought to you by [Bruno Vilhena Adorno](https://personalpages.manchester.ac.uk/staff/Bruno.Adorno/default.htm), [Murilo Marques Marinho](https://mmmarinho.github.io/), [Juan José Quiroz Omaña](https://juanjqo.github.io/), and [Frederico Fernandes Afonso Silva](https://ffasilva.github.io/).
