@@ -1,5 +1,5 @@
 <p align="center">
-   <img src="https://github.com/ffasilva/matlab/assets/17774387/34dc54da-8706-4234-8834-14c4230720ed" />
+   <img src="https://github.com/ffasilva/matlab/assets/17774387/9b63d7b1-77a4-4544-825a-afbf27dc4d37" />
 </p>
 
 Welcome to the DQ Robotics wiki!
